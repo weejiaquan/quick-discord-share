@@ -4,6 +4,13 @@ A Tampermonkey userscript that adds a one-click "Send to Discord" button to ever
 
 ![button placement: reply, repost, like, bookmark, discord, share]
 
+DEMO:
+
+
+https://github.com/user-attachments/assets/14fec121-1f75-47e6-a9cf-3e27efdd9e04
+
+
+
 ---
 
 ## ⚠️ Read this first — you can get your Discord account banned
